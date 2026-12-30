@@ -9,23 +9,22 @@ The session mirrors two GFM design questions:
 
 The practical intentionally ignores node features so that the mechanism stays visible.
 
+## Open in Colab
+
+Student notebook:
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/louistichelman/anais-gfm-practical/blob/main/gfm_practical.ipynb)
+
+Solution notebook:
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/louistichelman/anais-gfm-practical/blob/main/gfm_practical_solution.ipynb)
+
+On Colab, run the setup cell at the top of the notebook, then continue. Use **File → Save a copy in Drive** to keep your own copy.
+
 ## Files
 
-- `gfm_practical_student.ipynb` — two small implementation TODOs.
+- `gfm_practical.ipynb` — student version with several TODOs.
 - `gfm_practical_solution.ipynb` — complete runnable version.
 - `gfm_utils.py` — graph generation, training, evaluation, and real-data helpers.
 - `requirements.txt`
-
-## Suggested timing
-
-| Time | Part |
-|---|---|
-| 0–8 min | Exact Bayes in a two-class SBM |
-| 8–25 min | Mini-GFM implementation |
-| 25–30 min | Node/label permutation tests |
-| 30–45 min | Train on homophilic vs heterophilic priors |
-| 45–58 min | Synthetic prior shift + real graphs |
-| 58–60 min | Discussion |
 
 ## Model
 
@@ -39,9 +38,3 @@ The notebook loads Cora, CiteSeer, Texas, Cornell and Wisconsin through PyTorch 
 
 This is a diagnostic transfer experiment, not a standard benchmark comparison.
 
-## Setup
-
-```bash
-pip install -r requirements.txt
-jupyter lab
-```
